@@ -8,6 +8,8 @@ required to see it working.
 The app owns the Agora **RTC + RTM** lifecycle; the toolkit parses the agent's messages
 into transcript and agent-state callbacks.
 
+> Looking for the V2 engine version? See the `v2` branch.
+
 ## Layout
 
 - `server/` — the reused key-less Python/FastAPI backend (`GET /get_config`, `POST /startAgent`,
